@@ -3,7 +3,7 @@
   <img src="docs/readme/banner-light.svg" width="100%" alt="UniCalc: the five calculators students actually use">
 </picture>
 
-**[Open the live app](https://unicalculator.onrender.com)**. Built with Python and Flask, with no database and no build step.
+**Live demo:** [UniCalc](https://unicalculator-4hb2.onrender.com). Built with Python and Flask, with no database and no build step.
 
 Students end up with the same five tabs open every semester: a percentage calculator for marks, an attendance checker for the 75% rule, a currency converter, a BMI site full of ads, and something to track money. UniCalc puts them in one place.
 
