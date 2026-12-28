@@ -170,10 +170,16 @@ def bmi():
     if not 1 <= weight <= 500:
         raise ValueError("That weight looks unrealistic. Check your value and units.")
 
-    value = weight / (height * height)
+    # Adult BMI cut-offs are not appropriate for ages 2–19. Their BMI
+    # interpretation requires age- and sex-specific growth charts.
     if age < 20:
-        category = "Not shown for ages 2 to 19"   # kids use growth charts
-    elif value < 18.5:
+        return [
+            ("BMI", "Not displayed"),
+            ("Note", "For ages 2–19, BMI is interpreted using age- and sex-specific growth charts. This adult calculator does not provide that assessment."),
+        ]
+
+    value = weight / (height * height)
+    if value < 18.5:
         category = "Underweight"
     elif value < 25:
         category = "Normal weight"
